@@ -48,15 +48,15 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Mohammad-Farhan-Shaikh&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=Mohammad-Farhan-Shaikh&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?username=Mohammad-Farhan-Shaikh&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=Mohammad-Farhan-Shaikh&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Farhan-Shaikh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Farhan-Shaikh&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 ---
 
@@ -104,5 +104,5 @@ const currentLearning = {
 </p>
 
 <p align="center">
-  <i>⭐️ From (https://github.com/Mohammad-Farhan-shaikh/)</i>
+  <i>⭐️ From (https://github.com/Mohammad-Farhan-Shaikh/)</i>
 </p>
