@@ -63,7 +63,7 @@
 ### 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Mohammad-Farhan-Shaikh&theme=tokyonight&no-frame=true&margin-w=10" />
+<img src="https://github-profile-trophy.vercel.app/?username=Mohammad-Farhan-Shaikh&theme=algolia&no-frame=true" />
 </p>
 
 ---
