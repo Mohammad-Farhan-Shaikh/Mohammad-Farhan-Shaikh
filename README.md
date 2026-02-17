@@ -48,7 +48,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Mohammad-Farhan-Shaikh&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Farhan-Shaikh&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@
 ### 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Mohammad-Farhan-Shaikh&theme=tokyonight&no-frame=true&row=1&column=6" alt="trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=Mohammad-Farhan-Shaikh&theme=tokyonight&no-frame=true&margin-w=10" />
 </p>
 
 ---
